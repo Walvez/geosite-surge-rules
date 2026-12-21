@@ -1,6 +1,6 @@
 # NAME: ai (upstream: category-ai-!cn)
 # SOURCE: https://github.com/v2fly/domain-list-community
-# TOTAL: 249 (skipped regexp: 1)
+# TOTAL: 250 (skipped regexp: 1)
 # COMPAT: Surge RULE-SET / Clash Mihomo classical text / Quantumult X opt-parser
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.meta.com
@@ -118,6 +118,7 @@ DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,labs.google.com
 DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
